@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Hi, I'm Baqaullah Bappi
+### 📊 Data Analytics Student | Aspiring Full-Stack Developer
 
-<!--
-**bappi5-git/bappi5-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I’m currently working on my **Personal Finance Dashboard** (Google Sheets).
+- 🌱 I’m currently learning **Python** and **React** for my 2026 Roadmap.
+- 🎓 I recently completed the **Google Data Analytics Professional Certificate**.
+- 📍 Based in Multan, Pakistan.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack
+- **Data:** SQL, Tableau, Excel
+- **Dev:** (Learning) Python, React, HTML/CSS
+- **Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+"Building data-driven solutions, one commit at a time."
